@@ -68,7 +68,7 @@ export default function ProductCard({
           unoptimized={imageUrl.includes('unsplash.com') || imageUrl.includes('placehold.co')}
         />
         {hasDiscount && (
-          <span className="absolute left-2 top-2 rounded-full bg-[#B9F19D] px-2.5 py-1 text-[10px] font-bold text-gray-900 shadow-sm sm:left-3 sm:top-3 sm:text-xs">
+          <span className="absolute left-2 top-2 rounded-full bg-red-600 px-2.5 py-1 text-[10px] font-bold text-white shadow-sm sm:left-3 sm:top-3 sm:text-xs">
             -{Math.round(((oldPrice - price) / oldPrice) * 100)}%
           </span>
         )}
